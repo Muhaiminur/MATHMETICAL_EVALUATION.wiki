@@ -1,6 +1,7 @@
 Welcome to the MATHMETICAL_EVALUATION wiki!
-Problem Description:
-In this assignment, you will implement how to evaluate a mathematical expression. The program will ask the user to input a value(say n). Then user will input n lines of input each of which contains an identifier and its corresponding value. Then program will ask the user again to input a value(say m). Then user will input m lines of expressions. Your job is to calculate the final value for each of the given expression using first n lines of input. If you can't evaluate any expression from given numbers of identifiers then output 'Compilation Error'. Allowed mathematical operators are +(add), -(subtract), x(multiply), /(divide).
+
+Problem Description:  
+In this assignment, you will implement how to evaluate a mathematical expression. The program will ask the user to input a value(say n). Then user will input n lines of input each of which contains an identifier and its corresponding value. Then program will ask the user again to input a value(say m). Then user will input m lines of expressions. Your job is to calculate the final value for each of the given expression using first n lines of input. If you can't evaluate any expression from given numbers of identifiers then output 'Compilation Error'. Allowed mathematical operators are +(add), -(subtract), x(multiply), /(divide).  
 Input:
 3
 a = 1
